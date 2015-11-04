@@ -1,0 +1,1 @@
+# Welcome to the WFTF Target Checker wiki!
